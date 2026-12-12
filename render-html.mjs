@@ -5,6 +5,7 @@ import { minify as minifyHtml } from 'html-minifier-terser';
 const slugify = (name) => {
 	const slug = name.toLowerCase()
 		.replaceAll('’', '')
+		.replaceAll("'", '')
 		.replaceAll('-', '')
 		.replaceAll(' ', '-');
 	return slug;
