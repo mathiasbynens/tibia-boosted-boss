@@ -135,7 +135,6 @@
 	],
 	"20": [
 		"Bloodback",
-		"Brokul",
 		"Duke Krule",
 		"Goshnar’s Malice",
 		"Rupture",
@@ -144,6 +143,9 @@
 		"The Enraged Thorn Knight",
 		"The Flaming Orchid",
 		"The Souldespoiler"
+	],
+	"21": [
+		"Brokul"
 	],
 	"22": [
 		"Eradicator",
